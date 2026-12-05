@@ -4,21 +4,21 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://graph.facebook.com/v16.0/17841476156667936/media              ",
+        "url":              ",
         "sendBody": true,
         "bodyParameters": {
           "parameters": [
             {
               "name": "image_url",
-              "value": "={{$node[\"upload to cloud\"].json[\"secure_url\"]}}"
+              "value": 
             },
             {
               "name": "caption",
-              "value": "={{$node[\"generate caption\"].json[\"content\"]}}\n"
+              "value": "=
             },
             {
               "name": "access_token",
-              "value": "EAAUWj1xH12sBPbuzSh3UvddZAer6MLnR3Aj5rWeob0OYJJZBF6AL3PrG0yYAyUpxZCbvhORi5xLo00TgZBEQEkVq08bbwcjHW1XyReZAZCMLN0n3ZANdgOVEcsy4rmNZAIOUZAsdWy8FvaFvmoZBK2l3Ft9Y0rmiDFNwIerZCmFt4NGghqERaUmxJ2xvZAcnvHgidADu"
+              "value": 
             }
           ]
         },
@@ -53,7 +53,7 @@
           "parameters": [
             {
               "name": "creation_id",
-              "value": "=\n{{$node[\"post\"].json[\"id\"]}}\n\n"
+              "value": "=
             }
           ]
         },
@@ -70,7 +70,7 @@
     },
     {
       "parameters": {
-        "url": "https://picsum.photos/200",
+        "url": 
         "options": {
           "response": {
             "response": {
@@ -93,7 +93,7 @@
     },
     {
       "parameters": {
-        "url": "https://api.quotable.io/random",
+        "url": ,
         "options": {
           "allowUnauthorizedCerts": true,
           "response": {
@@ -128,7 +128,7 @@
         "resource": "image",
         "modelId": {
           "__rl": true,
-          "value": "models/gemini-2.0-flash-exp-image-generation",
+          "value": 
           "mode": "list",
           "cachedResultName": "models/gemini-2.0-flash-exp-image-generation"
         },
@@ -153,7 +153,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api.cloudinary.com/v1_1/dgb9qphbd/image/upload",
+        "url": 
         "sendBody": true,
         "contentType": "multipart-form-data",
         "bodyParameters": {
@@ -165,7 +165,7 @@
             },
             {
               "name": "upload_preset",
-              "value": "unsigned_preset"
+              "value": 
             }
           ]
         },
@@ -177,7 +177,7 @@
         -1536,
         -512
       ],
-      "id": "de59a811-8440-4bd5-bf6a-01b9ecd0094c",
+      "id": ,
       "name": "upload to cloud"
     },
     {
@@ -198,7 +198,7 @@
           "parameters": [
             {
               "name": "input",
-              "value": "= {\n  \"data\": [\n    \"{{ $json[\"secure_url\"] }}\"\n  ]\n}\n\n\n\n\n"
+              "value": 
             }
           ]
         },
@@ -247,7 +247,7 @@
       "name": "Facebook Graph API",
       "credentials": {
         "facebookGraphApi": {
-          "id": "ILpM7ONPFV1y1U5A",
+          "id": 
           "name": "n8n integration"
         }
       }
