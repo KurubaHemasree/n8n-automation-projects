@@ -30,20 +30,20 @@
         -1104,
         -512
       ],
-      "id": "b4b44089-a7c1-4a85-9d98-28ea972e46b9",
+      "id": ,
       "name": "post",
       "alwaysOutputData": false
     },
     {
       "parameters": {
         "method": "POST",
-        "url": "=https://graph.facebook.com/v16.0/17841476156667936/media_publish\n",
+        "url": "",
         "sendQuery": true,
         "queryParameters": {
           "parameters": [
             {
               "name": "access_token",
-              "value": "EAAUWj1xH12sBPbuzSh3UvddZAer6MLnR3Aj5rWeob0OYJJZBF6AL3PrG0yYAyUpxZCbvhORi5xLo00TgZBEQEkVq08bbwcjHW1XyReZAZCMLN0n3ZANdgOVEcsy4rmNZAIOUZAsdWy8FvaFvmoZBK2l3Ft9Y0rmiDFNwIerZCmFt4NGghqERaUmxJ2xvZAcnvHgidADu\n\n"
+              "value": ""
             }
           ]
         },
@@ -65,7 +65,7 @@
         -848,
         -512
       ],
-      "id": "6c33f451-3770-461c-b8a8-184a61b7d6f4",
+      "id": "",
       "name": "publish"
     },
     {
@@ -87,7 +87,7 @@
         -800,
         704
       ],
-      "id": "9e4a45d5-4452-4f3e-aa20-e4a568590702",
+      "id": "",
       "name": "get image",
       "alwaysOutputData": false
     },
@@ -109,7 +109,7 @@
         -1328,
         -512
       ],
-      "id": "3829d304-4a0f-4a56-bd67-586ce4f537e7",
+      "id": "",
       "name": "generate caption"
     },
     {
@@ -120,7 +120,7 @@
         -1248,
         720
       ],
-      "id": "ebf8c14e-20f2-4af9-a18a-699659432aca",
+      "id": "",
       "name": "When clicking ‘Execute workflow’"
     },
     {
@@ -141,7 +141,7 @@
         -1744,
         -320
       ],
-      "id": "7d754323-379c-4934-9f65-2ffd6253cb30",
+      "id": "",
       "name": "Generate an image",
       "credentials": {
         "googlePalmApi": {
@@ -183,7 +183,7 @@
     {
       "parameters": {
         "method": "POST",
-        "url": "https://api-inference.huggingface.co/models/Salesforce/blip-image-captioning-base",
+        "url": "e",
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
@@ -210,7 +210,7 @@
         -336,
         864
       ],
-      "id": "7269f2fa-4fe1-4f21-ae0f-aa46bed48d61",
+      "id": "",
       "name": "caption"
     },
     {
@@ -230,7 +230,7 @@
         -2016,
         -256
       ],
-      "id": "2b02d549-5d87-46b2-b326-1d6f6c6485d5",
+      "id": "",
       "name": "Schedule Trigger"
     },
     {
@@ -243,7 +243,7 @@
         -976,
         752
       ],
-      "id": "b4d4674f-2162-49bc-a575-3ec622873fa5",
+      "id": "",
       "name": "Facebook Graph API",
       "credentials": {
         "facebookGraphApi": {
@@ -331,11 +331,11 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "ca987555-2f7b-4ed9-ad77-d8910c0c0538",
+  "versionId": "",
   "meta": {
     "templateCredsSetupCompleted": true,
-    "instanceId": "226fb23f79b1d874b1a5bd5603c79ef0006909ef671d32b8b9269524cb1cdb02"
+    "instanceId": ""
   },
-  "id": "n34HTIeU5pditB6c",
+  "id": "",
   "tags": []
 }
