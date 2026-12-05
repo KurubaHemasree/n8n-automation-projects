@@ -14,7 +14,7 @@
             },
             {
               "name": "caption",
-              "value": "=
+              "value": 
             },
             {
               "name": "access_token",
@@ -30,20 +30,20 @@
         -1104,
         -512
       ],
-      "id": ,
+      "id": 
       "name": "post",
       "alwaysOutputData": false
     },
     {
       "parameters": {
         "method": "POST",
-        "url": "",
+        "url": 
         "sendQuery": true,
         "queryParameters": {
           "parameters": [
             {
               "name": "access_token",
-              "value": ""
+              "value": 
             }
           ]
         },
@@ -53,7 +53,7 @@
           "parameters": [
             {
               "name": "creation_id",
-              "value": "=
+              "value": 
             }
           ]
         },
@@ -65,7 +65,7 @@
         -848,
         -512
       ],
-      "id": "",
+      "id": 
       "name": "publish"
     },
     {
@@ -87,13 +87,13 @@
         -800,
         704
       ],
-      "id": "",
+      "id": 
       "name": "get image",
       "alwaysOutputData": false
     },
     {
       "parameters": {
-        "url": ,
+        "url": 
         "options": {
           "allowUnauthorizedCerts": true,
           "response": {
@@ -109,7 +109,7 @@
         -1328,
         -512
       ],
-      "id": "",
+      "id": 
       "name": "generate caption"
     },
     {
@@ -120,7 +120,7 @@
         -1248,
         720
       ],
-      "id": "",
+      "id": 
       "name": "When clicking ‘Execute workflow’"
     },
     {
@@ -177,19 +177,19 @@
         -1536,
         -512
       ],
-      "id": ,
+      "id": 
       "name": "upload to cloud"
     },
     {
       "parameters": {
         "method": "POST",
-        "url": "e",
+        "url": 
         "sendHeaders": true,
         "headerParameters": {
           "parameters": [
             {
               "name": "Authorization",
-              "value": ""
+              "value": 
             }
           ]
         },
@@ -210,7 +210,7 @@
         -336,
         864
       ],
-      "id": "",
+      "id": 
       "name": "caption"
     },
     {
@@ -230,7 +230,7 @@
         -2016,
         -256
       ],
-      "id": "",
+      "id": 
       "name": "Schedule Trigger"
     },
     {
@@ -243,7 +243,7 @@
         -976,
         752
       ],
-      "id": "",
+      "id": 
       "name": "Facebook Graph API",
       "credentials": {
         "facebookGraphApi": {
@@ -331,11 +331,11 @@
     "executionOrder": "v1",
     "binaryMode": "separate"
   },
-  "versionId": "",
+  "versionId": 
   "meta": {
     "templateCredsSetupCompleted": true,
     "instanceId": ""
   },
-  "id": "",
+  "id": 
   "tags": []
 }
