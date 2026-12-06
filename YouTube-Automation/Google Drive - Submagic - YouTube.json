@@ -1,0 +1,235 @@
+{
+  "name": "Google Drive - Submagic - YouTube",
+  "nodes": [
+    {
+      "parameters": {
+        "content": "## Upload from google drive to Submagic",
+        "height": 240,
+        "width": 620,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        592
+      ],
+      "id": "6641e00d-11bb-47ad-a83b-28dc91bbb86c",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "pollTimes": {
+          "item": [
+            {
+              "mode": "everyMinute"
+            }
+          ]
+        },
+        "triggerOn": "specificFolder",
+        "folderToWatch": {
+          "__rl": true,
+          "value": "1GcIt7V08ISIrVykg_y6uTSGwy5zGy4E_",
+          "mode": "list",
+          "cachedResultName": "submagic-videos",
+          "cachedResultUrl": "https://drive.google.com/drive/folders/1GcIt7V08ISIrVykg_y6uTSGwy5zGy4E_"
+        },
+        "event": "fileCreated",
+        "options": {
+          "fileType": "all"
+        }
+      },
+      "type": "n8n-nodes-base.googleDriveTrigger",
+      "typeVersion": 1,
+      "position": [
+        48,
+        672
+      ],
+      "id": "d9d80088-d716-4523-b586-756531511519",
+      "name": "Google Drive Trigger",
+      "credentials": {
+        "googleDriveOAuth2Api": {
+          "id": "U7OTkNNZmBeAYHIe",
+          "name": "Google Drive account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.submagic.co/v1/projects",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n    \"videoUrl\": \"{{ $json.webContentLink  }}\",\n    \"language\": \"en\",\n    \"title\": \"My Video\",\n    \"magicZooms\": true,\n    \"magicBrolls\": true,\n    \"magicBrollsPercentage\": 50,\n    \"webhookUrl\": \"http://localhost:5678/webhook/606f0034-53b2-496a-ab21-40ee775e6626\"\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        288,
+        672
+      ],
+      "id": "4b44616d-061d-4e5d-99b5-bcdf1cb73f35",
+      "name": "HTTP Request",
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "xpOd1swC6Ryrv0xv",
+          "name": "Header Auth account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "606f0034-53b2-496a-ab21-40ee775e6626",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [
+        48,
+        304
+      ],
+      "id": "b9ad151a-6a9e-43ea-9ed1-e21379a8df5e",
+      "name": "Webhook",
+      "webhookId": "606f0034-53b2-496a-ab21-40ee775e6626"
+    },
+    {
+      "parameters": {
+        "name": "=[Exported]-{{ $json.body.title }}",
+        "driveId": {
+          "__rl": true,
+          "mode": "list",
+          "value": "My Drive"
+        },
+        "folderId": {
+          "__rl": true,
+          "value": "1DyCp_CAu5-MjwFrk-HZ2vTpNvaMuVQOc",
+          "mode": "list",
+          "cachedResultName": "submagic-exports",
+          "cachedResultUrl": "https://drive.google.com/drive/folders/1DyCp_CAu5-MjwFrk-HZ2vTpNvaMuVQOc"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleDrive",
+      "typeVersion": 3,
+      "position": [
+        528,
+        64
+      ],
+      "id": "8979df2b-ae30-451f-ab25-09f945dc9b1c",
+      "name": "Upload file",
+      "credentials": {
+        "googleDriveOAuth2Api": {
+          "id": "DsQ7PxCWaZ0d5PLV",
+          "name": "Google Drive account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "url": "={{ $json.body.downloadUrl }}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        272,
+        304
+      ],
+      "id": "03e5dd20-5d55-4c1b-9353-b3abae2dba3e",
+      "name": "HTTP Request1"
+    },
+    {
+      "parameters": {
+        "resource": "video",
+        "operation": "upload",
+        "title": "Short Videos",
+        "regionCode": "GB",
+        "categoryId": "24",
+        "options": {
+          "description": "Description text",
+          "privacyStatus": "private"
+        }
+      },
+      "type": "n8n-nodes-base.youTube",
+      "typeVersion": 1,
+      "position": [
+        528,
+        304
+      ],
+      "id": "3245a97c-d140-4c94-b733-2fad38b49df6",
+      "name": "Upload a video"
+    },
+    {
+      "parameters": {
+        "content": "## Upload from submagic to your Google Drive and YouTube",
+        "height": 460,
+        "width": 740,
+        "color": 4
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ],
+      "id": "8bfc230c-4480-4fb7-9de2-e853a7194982",
+      "name": "Sticky Note1"
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Google Drive Trigger": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Webhook": {
+      "main": [
+        [
+          {
+            "node": "HTTP Request1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "HTTP Request1": {
+      "main": [
+        [
+          {
+            "node": "Upload file",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Upload a video",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "54cf0337-9821-4c3d-a038-ddfae3d43395",
+  "meta": {
+    "instanceId": "7f2fe92e3122ebfa065add9835099c0f9bd17f403a11908c76e5db9432c4d7a1"
+  },
+  "id": "QQLWNt93UHyhXBYQ",
+  "tags": []
+}
