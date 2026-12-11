@@ -1,6 +1,6 @@
  N8N Automation Projects:
 
-A collection of AI-powered automation projects built using n8n and Node.js to simplify daily tasks and improve productivity.
+A collection of AI-powered automation projects built using n8n to simplify daily tasks and improve productivity.
 
  Automations:
 
@@ -17,9 +17,8 @@ A collection of AI-powered automation projects built using n8n and Node.js to si
 
 - n8n – Workflow Automation
 - Node.js – Running n8n locally
-- Google Gemini / GPT – AI Integration
 - Webhooks – Workflow Triggers
-- APIs – Application Integrations
+- APIs – keys used 
 - Google Sheets – Data Organization
 - Google Drive – Video Storage
 - Submagic – Video Processing
